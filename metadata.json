@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Eduardo - Personal Trainer",
+  "description": "Eduardo personal trainer landing page offering high-performance online coaching protocols with a modern, sporty aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
